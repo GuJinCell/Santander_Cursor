@@ -1,0 +1,11 @@
+# Bloco de Notas - Requisitos
+
+# Python 3.x (recomendado 3.7 ou superior)
+# Tkinter geralmente vem incluído com Python
+
+# Para sistemas Linux, pode ser necessário instalar:
+# Ubuntu/Debian: sudo apt-get install python3-tk
+# Fedora: sudo dnf install python3-tkinter
+# Arch: sudo pacman -S tk
+
+# Não são necessárias dependências adicionais via pip
