@@ -13,7 +13,7 @@ class BlocoDeNotas(tk.Tk):
         self.modificado = False
         
         """ Área de texto com barra de rolagem """
-        self.text_area = scrolledtext.ScrolledText(self, wrap=tk.WORD)
+        self.text_area = scrolledtext.ScrolledText(self, wrap=tk.WORD, padx=3, pady=3)
         self.text_area.pack(expand=True, fill=tk.BOTH)
         
         """ Bind para detectar modificações """
